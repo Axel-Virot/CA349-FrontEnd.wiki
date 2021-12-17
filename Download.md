@@ -17,6 +17,8 @@ The front-end use by the admin let them:<br/><br/>
  * There are no third parties applications involved and components are not reusable.<br/>
  * The multiple VPC and the firewall should secure all the data stored by the company.<br/>
 
+## High-Level Design
+
 The implementation of our Eletro-Shop website needs a system capable of accurately managing constantly changing data values, as customers need to receive the inventory of each product in real time.<br/>
 Therefore, our website will need to use a client-api architecture in order to centralize the functions of our website, which will allow more reliable and efficient performance and a better user experience.<br/>
 The server will need to be able to track the user's data in order to avoid any errors in delivery or package confirmation.
