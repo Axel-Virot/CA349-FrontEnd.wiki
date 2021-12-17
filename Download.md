@@ -1,6 +1,6 @@
 # 0.1 Initial Release
 
-# System Architecture
+## System Architecture
 
 The front-end use by the customers let them:<br/><br/>
  * Search for items in the products database, using the products API.<br/>
